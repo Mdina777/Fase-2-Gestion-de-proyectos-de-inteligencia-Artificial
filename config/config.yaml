@@ -1,0 +1,10 @@
+mlflow:
+  tracking_uri: "http://localhost:5000"
+  model_name: "modelo_retencion_cartera"
+  model_stage: "Production"
+
+api:
+  title: "API de Retención de Cartera Activa"
+  version: "1.0.0"
+  host: "0.0.0.0"
+  port: 8000
