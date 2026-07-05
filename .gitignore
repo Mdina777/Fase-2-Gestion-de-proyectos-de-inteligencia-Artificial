@@ -1,0 +1,23 @@
+# Archivos del sistema Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# MLOps / MLflow locales
+mlruns/
+mlflow_artifacts/
+.mlflow/
+
+# Configuraciones de IDEs
+.vscode/
+.idea/
